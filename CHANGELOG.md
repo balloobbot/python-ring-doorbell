@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.15](https://github.com/python-ring-doorbell/python-ring-doorbell/tree/0.9.15)
+
+[Full Changelog](https://github.com/python-ring-doorbell/python-ring-doorbell/compare/0.9.14...0.9.15)
+
+### Floodlight Cam 2K
+
+The library recognizes the wired Floodlight Cam 2K and exposes its light, siren, and motion detection controls. [#567](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/567) (@PCTEJA)
+
 ## [0.9.14](https://github.com/python-ring-doorbell/python-ring-doorbell/tree/0.9.14) (2026-02-27)
 
 [Full Changelog](https://github.com/python-ring-doorbell/python-ring-doorbell/compare/0.9.13...0.9.14)
